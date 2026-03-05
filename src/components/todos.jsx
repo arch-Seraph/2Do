@@ -1,6 +1,6 @@
 import List from "@mui/material/List";
 import TodoItem from "./todo";
-import TodoForm from "./TodoForm";
+import TodoForm from "./todoForm";
 import { Box, Typography } from "@mui/material";
 
 import { useState, useEffect } from "react";
